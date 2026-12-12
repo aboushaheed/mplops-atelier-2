@@ -1,0 +1,10 @@
+# Environnements Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ne PAS ignorer .dvc/ : .dvc/config (remote B2, sans secret) doit être versionné.
+# Le cache, tmp/ et config.local sont déjà exclus par .dvc/.gitignore.
+# Les sorties du pipeline (data/, models/, metrics/) sont exclues par les
+# .gitignore que DVC écrit lui-même dans ces dossiers (dvc add / dvc repro).
